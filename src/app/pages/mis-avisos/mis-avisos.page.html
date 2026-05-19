@@ -1,0 +1,35 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Publicaciones</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <ion-list>
+    <ion-item *ngFor="let aviso of avisos; let i = index">
+
+      <ion-img
+        [src]="aviso.imagen"
+        style="width: 100px; height: 100px; object-fit: cover; border-radius: 10px;">
+      </ion-img>
+
+      <ion-label>
+        <h2>{{ aviso.titulo }}</h2>
+        <small>{{ aviso.fecha | date:'dd/MM/yyyy' }}</small>
+      </ion-label>
+      <ion-button fill="clear" color="danger" (click)="abrirModal(i)">
+        <ion-icon name="trash" class="trash-icon"></ion-icon>
+      </ion-button>
+
+    </ion-item>
+  </ion-list>
+
+  <!-- BOTÓN + -->
+  <ion-fab slot="fixed" vertical="bottom" horizontal="end">
+    <ion-fab-button routerLink="/crear-aviso">
+      <ion-icon name="add"></ion-icon>
+    </ion-fab-button>
+  </ion-fab>
+
+</ion-content>

@@ -1,0 +1,7 @@
+{
+  "name": "avisosApp",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

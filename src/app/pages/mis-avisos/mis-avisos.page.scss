@@ -1,0 +1,20 @@
+ion-thumbnail img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+ion-img {
+  max-width: 250px;
+  margin: 10px auto;
+}
+
+ion-item ion-button {
+  --padding-start: 6px;
+  --padding-end: 6px;
+}
+
+.trash-icon {
+  font-size: 26px;
+}
